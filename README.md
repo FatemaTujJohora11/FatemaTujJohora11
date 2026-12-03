@@ -126,6 +126,14 @@ Compared five classification algorithms on utensil images and five regression al
 
 [**View Machine Learning Model Comparison Lab on GitHub**](https://github.com/FatemaTujJohora11/machine-learning-model-comparison-lab)
 
+### CNN Animal Image Classification — Labs 4 & 5
+
+*Academic Deep Learning Laboratory Project | Memorial University of Newfoundland*
+
+Trained and evaluated **117 hybrid CNN + Dense configurations** to classify **3,000 images of cats, dogs and snakes** using TensorFlow/Keras. The validation-selected model (EXP_074) achieved **77.33% validation accuracy** and **68.67% observed test accuracy**. The highest observed test accuracy was **71.83%** (EXP_044 and EXP_014), but repeated comparisons on the same test set limit independent generalization claims.
+
+[**View CNN Animal Image Classification Project on GitHub**](https://github.com/FatemaTujJohora11/cnn-animal-image-classification)
+
 ## Technical Skills
 
 **Programming:** Python, Java (academic coursework)
