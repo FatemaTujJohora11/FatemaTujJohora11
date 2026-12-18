@@ -22,7 +22,8 @@ My current work brings together AI education, machine learning, academic researc
 - Developed preliminary beginner-focused content for **four Introduction to Large Language Models modules** aligned with **seven learning objectives**.
 - Created an attention micro-activity with a worked example and **two assessment questions**, refining explanations for technical accuracy and learner clarity.
 - Reviewed learning materials covering tokenization, embeddings, attention, Transformer architectures and responsible AI for sequencing, accuracy and beginner suitability.
-- Contributed to introductory **MLP and CNN** materials and supported **approximately 11 technical training sessions as a helper or observer**.
+- Added instructional content to **LLM training sessions** and contributed to **AI Ethics** learning materials.
+- Added content covering **two Deep Learning approaches—MLP and CNN**—and served as a **helper in approximately 12 LLM, Python and Machine Learning training sessions**.
 
 [**View ACENET Internship Contributions**](https://github.com/FatemaTujJohora11/acenet-ai-training-internship)
 
