@@ -5,7 +5,7 @@
 Master of Applied Science (MASc) in Computer Engineering  
 Memorial University of Newfoundland, Canada
 
-Digital Training – AI Intern at ACENET
+Digital Training – AI Internship at ACENET (completed December 2026)
 
 ## About Me
 
@@ -17,12 +17,14 @@ My current work brings together AI education, machine learning, academic researc
 
 ### Digital Training – AI Intern | ACENET
 
-*September 2026 – December 2026*
+*September 2026 – December 11, 2026 | Completed internship*
 
-- Developing beginner-friendly educational materials for an *Introduction to Large Language Models* course.
-- Creating learning content covering tokenization, embeddings, attention, Transformer architectures, and responsible AI.
-- Contributing to beginner-level deep learning course materials, including MLP and CNN learning activities and examples.
-- Supporting participants during Python, Machine Learning, and LLM training sessions by helping with exercises and technical questions.
+- Developed preliminary beginner-focused content for **four Introduction to Large Language Models modules** aligned with **seven learning objectives**.
+- Created an attention micro-activity with a worked example and **two assessment questions**, refining explanations for technical accuracy and learner clarity.
+- Reviewed learning materials covering tokenization, embeddings, attention, Transformer architectures and responsible AI for sequencing, accuracy and beginner suitability.
+- Contributed to introductory **MLP and CNN** materials and supported **approximately 11 technical training sessions as a helper or observer**.
+
+[**View ACENET Internship Contributions**](https://github.com/FatemaTujJohora11/acenet-ai-training-internship)
 
 ## Selected Python Projects
 
